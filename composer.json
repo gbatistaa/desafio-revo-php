@@ -1,0 +1,23 @@
+{
+    "name": "agpcodesystems/desafio001",
+    "description": "Desafio para o processo seletivo do AGP",
+    "authors": [
+        {
+            "name": "Jocelino Neto",
+            "email": "jocelino@visu.cc"
+        },
+        {
+            "name": "Aryel Mota Góis",
+            "email": "aryel@visu.cc"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "ext-pdo": "*",
+        "illuminate/database": "^8.80",
+        "nesbot/carbon": "^2.72"
+    },
+    "autoload": {
+        "psr-4": { "App\\": "src/" }
+    }
+}
